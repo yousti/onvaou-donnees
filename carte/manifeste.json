@@ -1,0 +1,21 @@
+{
+  "nom": "abidjan",
+  "fichier": "abidjan.pmtiles",
+  "source": "https://build.protomaps.com/20261123.pmtiles",
+  "date_source": "20261123",
+  "bbox": [
+    -4.25,
+    5.19,
+    -3.72,
+    5.53
+  ],
+  "minzoom": 0,
+  "maxzoom": 15,
+  "taille_octets": 19326929,
+  "sha256": "ebb5dff9ff7f3ff955ba61feb35d2f16af017fb194a320e57470e6396a8f977d",
+  "budget_octets": 36700160,
+  "budget_respecte": true,
+  "outil": "pmtiles 1.31.2, commit a3e4951ea6a0477b784c27c1dcbfd9c130878c5a, built at 2026-07-22T18:59:03Z",
+  "licence": "Données © contributeurs OpenStreetMap, ODbL ; tuiles Protomaps",
+  "produit_le": "2026-11-24T20:42:23+00:00"
+}
